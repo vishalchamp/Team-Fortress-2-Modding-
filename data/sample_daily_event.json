@@ -1,0 +1,158 @@
+{
+  "day": 1,
+  "label": "Opening Day",
+  "matches": [
+    {
+      "match": {
+        "match_id": "match_001",
+        "label": "Round 1",
+        "map_name": "cp_badlands",
+        "scores": {
+          "Team Alpha": 5,
+          "Team Bravo": 3
+        },
+        "winner": "Team Alpha",
+        "duration": "32:14"
+      },
+      "players": [
+        {
+          "name": "Vishal",
+          "steam_id": "STEAM_0:1:111",
+          "team": "Team Alpha",
+          "class": "Soldier",
+          "kills": 24,
+          "deaths": 10,
+          "assists": 7,
+          "headshots": 2,
+          "accuracy": 46,
+          "damage": 7200,
+          "healing": 0,
+          "captures": 3,
+          "defenses": 1
+        },
+        {
+          "name": "Muneeb",
+          "steam_id": "STEAM_0:1:112",
+          "team": "Team Alpha",
+          "class": "Medic",
+          "kills": 4,
+          "deaths": 8,
+          "assists": 19,
+          "headshots": 0,
+          "accuracy": 30,
+          "damage": 900,
+          "healing": 10500,
+          "captures": 0,
+          "defenses": 1
+        },
+        {
+          "name": "Pranav",
+          "steam_id": "STEAM_0:1:113",
+          "team": "Team Bravo",
+          "class": "Sniper",
+          "kills": 18,
+          "deaths": 13,
+          "assists": 4,
+          "headshots": 12,
+          "accuracy": 52,
+          "damage": 5100,
+          "healing": 0,
+          "captures": 0,
+          "defenses": 2
+        },
+        {
+          "name": "Rishi",
+          "steam_id": "STEAM_0:1:114",
+          "team": "Team Bravo",
+          "class": "Scout",
+          "kills": 16,
+          "deaths": 17,
+          "assists": 6,
+          "headshots": 1,
+          "accuracy": 38,
+          "damage": 4300,
+          "healing": 0,
+          "captures": 2,
+          "defenses": 0
+        }
+      ]
+    },
+    {
+      "match": {
+        "match_id": "match_002",
+        "label": "Round 2 - Side Switch",
+        "map_name": "koth_product",
+        "scores": {
+          "Team Bravo": 3,
+          "Team Alpha": 2
+        },
+        "winner": "Team Bravo",
+        "duration": "28:40"
+      },
+      "players": [
+        {
+          "name": "Vishal",
+          "steam_id": "STEAM_0:1:111",
+          "team": "Team Bravo",
+          "class": "Soldier",
+          "kills": 19,
+          "deaths": 12,
+          "assists": 8,
+          "headshots": 1,
+          "accuracy": 41,
+          "damage": 6900,
+          "healing": 0,
+          "captures": 2,
+          "defenses": 2
+        },
+        {
+          "name": "Muneeb",
+          "steam_id": "STEAM_0:1:112",
+          "team": "Team Bravo",
+          "class": "Medic",
+          "kills": 3,
+          "deaths": 6,
+          "assists": 22,
+          "headshots": 0,
+          "accuracy": 32,
+          "damage": 700,
+          "healing": 11200,
+          "captures": 1,
+          "defenses": 0
+        },
+        {
+          "name": "Pranav",
+          "steam_id": "STEAM_0:1:113",
+          "team": "Team Alpha",
+          "class": "Sniper",
+          "kills": 21,
+          "deaths": 11,
+          "assists": 5,
+          "headshots": 14,
+          "accuracy": 57,
+          "damage": 6200,
+          "healing": 0,
+          "captures": 1,
+          "defenses": 1
+        },
+        {
+          "name": "Rishi",
+          "steam_id": "STEAM_0:1:114",
+          "team": "Team Alpha",
+          "class": "Scout",
+          "kills": 14,
+          "deaths": 18,
+          "assists": 8,
+          "headshots": 0,
+          "accuracy": 35,
+          "damage": 3900,
+          "healing": 0,
+          "captures": 4,
+          "defenses": 0
+        }
+      ]
+    }
+  ],
+  "exported_at": "2026-05-23T22:15:00",
+  "session_id": "tf2_session_sample_001"
+}

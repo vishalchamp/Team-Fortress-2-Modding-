@@ -1,0 +1,175 @@
+{
+  "name": "StatForge Community Cup",
+  "status": "Draft",
+  "format": "Round Robin + Final",
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-05-22",
+      "label": "Opening Day",
+      "fixtures": [
+        {
+          "time": "20:00",
+          "team_a": "RED Rust Rockets",
+          "team_b": "BLU Bolt Brigade",
+          "map": "cp_badlands",
+          "status": "Upcoming"
+        },
+        {
+          "time": "21:00",
+          "team_a": "Dustbowl Donkeys",
+          "team_b": "Payload Pirates",
+          "map": "pl_upward",
+          "status": "Upcoming"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-05-23",
+      "label": "Final Day",
+      "fixtures": [
+        {
+          "time": "20:00",
+          "team_a": "Top Seed",
+          "team_b": "Second Seed",
+          "map": "koth_product",
+          "status": "Final Placeholder"
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "name": "RED Rust Rockets",
+      "tag": "RED",
+      "players": [
+        {
+          "name": "Vishal",
+          "steam_id": "STEAM_0:1:111111",
+          "team": "RED",
+          "class": "Soldier",
+          "kills": 34,
+          "deaths": 14,
+          "assists": 10,
+          "headshots": 0,
+          "headshot_rate": 0,
+          "accuracy": 42,
+          "damage": 9350,
+          "healing": 0,
+          "captures": 3,
+          "defenses": 4,
+          "most_played_with": "Doc Pepper",
+          "duo_rating": "Classic Problem"
+        },
+        {
+          "name": "Doc Pepper",
+          "steam_id": "STEAM_0:1:222222",
+          "team": "RED",
+          "class": "Medic",
+          "kills": 4,
+          "deaths": 9,
+          "assists": 31,
+          "headshots": 0,
+          "headshot_rate": 0,
+          "accuracy": 28,
+          "damage": 820,
+          "healing": 18400,
+          "captures": 1,
+          "defenses": 6,
+          "most_played_with": "Vishal",
+          "duo_rating": "Dynamic Duo"
+        },
+        {
+          "name": "GearDad",
+          "steam_id": "STEAM_0:1:333333",
+          "team": "RED",
+          "class": "Engineer",
+          "kills": 18,
+          "deaths": 10,
+          "assists": 16,
+          "headshots": 0,
+          "headshot_rate": 0,
+          "accuracy": 35,
+          "damage": 6100,
+          "healing": 2400,
+          "captures": 0,
+          "defenses": 12,
+          "most_played_with": "Vishal",
+          "duo_rating": "Sentry Landlord"
+        }
+      ],
+      "played": 0,
+      "wins": 0,
+      "losses": 0,
+      "points": 0
+    },
+    {
+      "name": "BLU Bolt Brigade",
+      "tag": "BLU",
+      "players": [
+        {
+          "name": "Scopey",
+          "steam_id": "STEAM_0:1:444444",
+          "team": "BLU",
+          "class": "Sniper",
+          "kills": 29,
+          "deaths": 16,
+          "assists": 5,
+          "headshots": 21,
+          "headshot_rate": 72,
+          "accuracy": 51,
+          "damage": 7200,
+          "healing": 0,
+          "captures": 0,
+          "defenses": 3,
+          "most_played_with": "Bonkless",
+          "duo_rating": "Long Range Chaos"
+        },
+        {
+          "name": "Bonkless",
+          "steam_id": "STEAM_0:1:555555",
+          "team": "BLU",
+          "class": "Scout",
+          "kills": 12,
+          "deaths": 29,
+          "assists": 8,
+          "headshots": 0,
+          "headshot_rate": 0,
+          "accuracy": 24,
+          "damage": 3150,
+          "healing": 0,
+          "captures": 4,
+          "defenses": 1,
+          "most_played_with": "Scopey",
+          "duo_rating": "Friendship > Victory"
+        },
+        {
+          "name": "SneakyToast",
+          "steam_id": "STEAM_0:1:666666",
+          "team": "BLU",
+          "class": "Spy",
+          "kills": 19,
+          "deaths": 21,
+          "assists": 4,
+          "headshots": 0,
+          "headshot_rate": 0,
+          "accuracy": 31,
+          "damage": 4300,
+          "healing": 0,
+          "captures": 1,
+          "defenses": 0,
+          "most_played_with": "Scopey",
+          "duo_rating": "Suspicious Pair"
+        }
+      ],
+      "played": 0,
+      "wins": 0,
+      "losses": 0,
+      "points": 0
+    }
+  ],
+  "fixtures": [],
+  "exported_at": "2026-05-23T22:15:00",
+  "session_id": "tf2_session_sample_001"
+}

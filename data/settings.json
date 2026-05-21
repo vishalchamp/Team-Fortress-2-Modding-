@@ -1,0 +1,29 @@
+{
+  "network_roots": [
+    "",
+    ""
+  ],
+  "auto_load_on_launch": true,
+  "manual_json_enabled": false,
+  "sync_between_available_roots": true,
+  "show_unknown_winner_rounds": false,
+  "last_scan_at": "2026-05-22T03:39:11",
+  "last_scan_summary": [
+    {
+      "path": "",
+      "kind": "Network Root 1",
+      "available": false,
+      "imported": 0,
+      "skipped": 0,
+      "message": "Path is empty."
+    },
+    {
+      "path": "",
+      "kind": "Network Root 2",
+      "available": false,
+      "imported": 0,
+      "skipped": 0,
+      "message": "Path is empty."
+    }
+  ]
+}
